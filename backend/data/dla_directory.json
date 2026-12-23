@@ -1,0 +1,10 @@
+{
+ "source": "https://www.rbi.org.in (Digital Lending Apps directory, live since 1 July 2025)",
+ "demo": true,
+ "snapshot_date": null,
+ "note": "DEMO entries only: the fictional apps used in the FinePrint sample documents. Before the pitch, add real rows from RBI's directory (app name + regulated entity) and set demo to false.",
+ "entries": [
+  {"app": "KiranCash", "lender": "Kiran Finance Ltd"},
+  {"app": "Sahyog Bank Loans", "lender": "Sahyog Bank Ltd"}
+ ]
+}

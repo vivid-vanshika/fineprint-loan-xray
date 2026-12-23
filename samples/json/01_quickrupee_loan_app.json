@@ -1,0 +1,32 @@
+{
+ "title": "QuickRupee instant-loan app terms",
+ "kind": "loan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "QuickRupee - Instant Personal Loan\nLoan Terms and Conditions\nFictional sample document created for the FinePrint demo. Not a real offer.\nApp Name: QuickRupee\nLending Partner: As assigned by the Platform from time to time\nBorrower: Arjun Mehta\nMobile: 9876543210\nPAN: ABCDE1234F\nDate of disbursal: 02 January 2027\n1. Loan Details\nLoan Amount: ₹10,000\nProcessing Fee: ₹1,186 (deducted from disbursal)\nGST on Processing Fee: ₹214 (deducted from disbursal)\nNet Disbursed Amount: ₹8,600\nRate of Interest: 7% per month (flat)\nTenure: 60 days\nTotal Repayment Amount: ₹11,400, payable in one instalment on day 60 from the date of disbursal.\nDue date: 03 March 2027\n2. Default and Charges\nIf the Borrower fails to pay the repayment amount on the due date, the Borrower shall be in default.\nLate payment charge: 2% per day on the loan amount until full repayment.\nOther charges as applicable may be levied at the sole discretion of the Platform.\n3. Repayment\nThe Borrower authorises an e-mandate (auto-debit) on the linked bank account for up to ₹25,000.\nBounce charge: ₹750 for every failed auto-debit attempt."
+  },
+  {
+   "page": 2,
+   "text": "4. Permissions and Data\nBy using the App, the Borrower grants permission to access the contact list, call logs and photo gallery on the device for credit assessment and recovery.\nThe App may store this data on its servers for as long as it considers necessary.\n5. Recovery\nIn case of default, the Platform or its agents may reach out to the Borrower's family members and references.\n6. Prepayment\nPrepayment is not permitted before the due date.\n7. Governing Law\nThese terms are governed by the laws of India.\n8. Acceptance\nBy clicking \"I Agree\", the Borrower accepts all terms above."
+  }
+ ],
+ "expected": {
+  "received": 8600,
+  "total_repay": 11400,
+  "apr_pct": 198.1,
+  "flags": [
+   "L2",
+   "L3",
+   "L4",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12"
+  ],
+  "verdict": "red"
+ }
+}

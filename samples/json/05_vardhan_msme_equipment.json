@@ -1,0 +1,29 @@
+{
+ "title": "Vardhan MSME equipment-finance loan (flat rate)",
+ "kind": "loan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Vardhan Equipment Finance Ltd\nMSME Equipment Finance Agreement\nFictional sample document created for the FinePrint demo. Not a real offer.\nLender: Vardhan Equipment Finance Ltd\nBorrower: Shree Ganesh Fabrication Works\nKey Facts Statement\nLoan amount: ₹5,00,000\nRate of interest: 21% per annum (flat)\nLoan tenure: 24 months\nNumber of instalments: 24\nEMI amount: ₹29,583\nDocumentation charge including GST: ₹5,900\nNet disbursed amount: ₹4,94,100\nAnnual Percentage Rate (APR): 21%\nSchedule of charges: all fees and charges payable under this loan are listed in Annexure A."
+  },
+  {
+   "page": 2,
+   "text": "General conditions\nDefault: If any EMI is not paid on its due date, the Borrower shall be in default.\nPenal interest: 3% per month, compounded monthly, on the entire outstanding loan in case of any delay.\nBounce charge: ₹1,000 for each dishonoured NACH presentation.\nRepayment by NACH mandate of ₹29,583 per month.\nForeclosure: not permitted during the first 12 months; thereafter a charge of 4% of principal outstanding applies.\nAny other charges as decided by the Lender from time to time shall also be payable."
+  }
+ ],
+ "expected": {
+  "received": 494100,
+  "total_repay": 709992,
+  "apr_pct": 37.6,
+  "flags": [
+   "L0",
+   "L1",
+   "L5",
+   "L9",
+   "L12",
+   "G_kfs",
+   "G_lender"
+  ],
+  "verdict": "red"
+ }
+}

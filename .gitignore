@@ -1,0 +1,21 @@
+# secrets
+backend/.env
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# web
+web/node_modules/
+web/dist/
+web/public/tess/
+*.tsbuildinfo
+
+# os / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

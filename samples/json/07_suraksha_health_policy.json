@@ -1,0 +1,26 @@
+{
+ "title": "Suraksha Health Plus insurance policy",
+ "kind": "insurance",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Navjeevan General Insurance Co. Ltd\nSuraksha Health Plus - Policy Wording and Schedule\nFictional sample document created for the FinePrint demo. Not a real offer.\nPolicy Schedule\nInsured person: Kamla Ben Patel\nSum Insured: ₹5,00,000\nAnnual Premium: ₹12,400 (including GST)\nPolicy period: 1 year\n3. Waiting periods\nPre-existing diseases are covered only after 36 months of continuous coverage with us.\nSpecific illnesses such as hernia and joint disorders: 24 months waiting period.\n4. Limits\nRoom rent: up to 1% of sum insured per day. ICU: up to 2% of sum insured per day.\nIf a higher room category is chosen, all associated medical expenses are reduced in the same proportion.\nCo-payment: 20% of every admissible claim is payable by the insured person.\nCataract surgery: up to ₹40,000 per eye.\nKnee replacement: up to ₹1,00,000 per knee."
+  },
+  {
+   "page": 2,
+   "text": "5. Exclusions\n- Cosmetic or plastic surgery\n- Dental treatment unless caused by an accident\n- Spectacles, contact lenses and hearing aids\n- Treatment outside India\n- Injuries from adventure sports\n- Any treatment taken as an outpatient (OPD)\n6. Claims\nCashless claims must be intimated 48 hours before a planned admission.\nReimbursement claims must be filed within 30 days of discharge."
+  }
+ ],
+ "expected": {
+  "flags": [
+   "I1",
+   "I2",
+   "I3",
+   "I4",
+   "I4",
+   "I5",
+   "I6"
+  ],
+  "verdict": "red"
+ }
+}
