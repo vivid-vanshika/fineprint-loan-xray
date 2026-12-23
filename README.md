@@ -4,6 +4,8 @@
 
 FinePrint reads a loan agreement or loan-app terms and shows the real cost, the hidden charges and the risky clauses. It also checks health-insurance policies. Every number comes with the exact sentence and page it was taken from, and the whole app works in English and Hindi.
 
+![Built at PU Digital Hackathon 2.0](https://img.shields.io/badge/Built%20at-PU%20Digital%20Hackathon%202.0-4353EA) ![Python](https://img.shields.io/badge/Python-FastAPI-1FA58A) ![React](https://img.shields.io/badge/React-TypeScript-8B7CFF)
+
 Built by a team of five at **PU Digital Hackathon 2.0** (Parul University, December 2026).
 
 ![FinePrint loan cost overview](docs/screenshots/overview.png)
@@ -106,6 +108,12 @@ docs/                  feature notes, design system, screenshots
 ```
 
 ## Run it locally
+
+### Get the code
+```bash
+git clone https://github.com/vivid-vanshika/fineprint-loan-xray.git
+cd fineprint-loan-xray
+```
 
 ### Windows (one click)
 1. Install **Python 3.11+** (tick "Add to PATH") and **Node.js 20+**.
