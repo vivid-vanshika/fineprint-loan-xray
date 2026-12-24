@@ -24,8 +24,8 @@ app = FastAPI(title="FinePrint", version="2.0")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
 HERE = os.path.dirname(__file__)
-SAMPLES = os.path.join(HERE, "..", "..", "samples", "json")
-SAMPLE_PDFS = os.path.join(HERE, "..", "..", "samples", "pdf")
+SAMPLES = os.path.join(HERE, "..", "samples", "json")
+SAMPLE_PDFS = os.path.join(HERE, "..", "samples", "pdf")
 WEB = os.path.abspath(os.path.join(HERE, "..", "..", "web", "dist"))
 MAX_CHARS = 200_000
 

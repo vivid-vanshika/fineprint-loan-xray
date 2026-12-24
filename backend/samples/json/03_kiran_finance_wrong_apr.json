@@ -1,0 +1,24 @@
+{
+ "title": "Kiran Finance loan (APR mismatch)",
+ "kind": "loan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Kiran Finance Ltd (NBFC)\nLoan Agreement and Key Facts Statement\nFictional sample document created for the FinePrint demo. Not a real offer.\nLender: Kiran Finance Ltd\nDigital Lending App: KiranCash\nKey Facts Statement\nLoan amount: ₹50,000\nRate of interest: 24% per annum (reducing balance)\nLoan tenure: 12 months\nNumber of instalments: 12\nEMI amount: ₹4,728\nProcessing fee including GST: ₹1,180\nNet disbursed amount: ₹48,820\nTotal amount payable: ₹56,736\nAnnual Percentage Rate (APR): 24.0%\nCooling-off period: 1 day from disbursal.\nDefault: If any EMI is not paid on its due date, the Borrower shall be in default.\nPenal charges: ₹500 per missed EMI on the overdue amount.\nRepayment by NACH mandate of ₹4,728 per month."
+  }
+ ],
+ "expected": {
+  "received": 48820,
+  "total_repay": 56736,
+  "apr_pct": 28.7,
+  "flags": [
+   "L5",
+   "L0",
+   "G_kfs",
+   "G_dla",
+   "G_lender",
+   "G_cool"
+  ],
+  "verdict": "red"
+ }
+}

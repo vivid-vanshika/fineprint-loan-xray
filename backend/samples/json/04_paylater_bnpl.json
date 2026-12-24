@@ -1,0 +1,25 @@
+{
+ "title": "PayLater Plus buy-now-pay-later",
+ "kind": "loan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "PayLater Plus - Buy Now Pay Later Agreement\nFictional sample document created for the FinePrint demo. Not a real offer.\nApp Name: PayLater Plus\nLender: Zipcart Finance Pvt Ltd (NBFC)\nPurchase amount: ₹6,000\nConvenience fee: ₹299 (charged at the time of purchase)\nRepayment: 3 monthly instalments\nMonthly instalment amount: ₹2,150\nNumber of instalments: 3\nLate fee: ₹500 per missed instalment.\nOther charges as applicable from time to time will be shown in the App.\nYou authorise auto-debit from your bank account up to ₹50,000 for dues under this facility."
+  }
+ ],
+ "expected": {
+  "received": 5701,
+  "total_repay": 6450,
+  "apr_pct": 77.2,
+  "flags": [
+   "L1",
+   "L4",
+   "L7",
+   "L9",
+   "L10",
+   "L11",
+   "G_lender"
+  ],
+  "verdict": "red"
+ }
+}

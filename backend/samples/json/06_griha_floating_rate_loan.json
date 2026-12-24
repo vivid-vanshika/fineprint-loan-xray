@@ -1,0 +1,25 @@
+{
+ "title": "Griha Finance floating-rate loan",
+ "kind": "loan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Griha Finance Ltd\nHome Improvement Loan Agreement\nFictional sample document created for the FinePrint demo. Not a real offer.\nLender: Griha Finance Ltd\nBorrower: Rohan Desai\nKey Facts Statement\nLoan amount: ₹5,00,000\nRate of interest: 10.5% per annum (floating, linked to the RBI repo rate plus a spread of 5.0%)\nLoan tenure: 36 months\nNumber of instalments: 36\nEMI amount: ₹16,251\nProcessing fee including GST: ₹5,900\nNet disbursed amount: ₹4,94,100\nTotal amount payable: ₹5,85,036\nAnnual Percentage Rate (APR): 11.3%\nDate of first EMI: 10 February 2027\nCooling-off period: 3 days from disbursal."
+  },
+  {
+   "page": 2,
+   "text": "Interest reset\nThe rate of interest changes whenever the repo rate changes. The EMI will be kept the same and the tenure adjusted, unless the Borrower asks to change the EMI instead.\nDefault and charges\nDefault: If any EMI is not paid on its due date, the Borrower shall be in default of that EMI.\nPenal charges: ₹750 per month of delay on the overdue instalment.\nBounce charge: ₹500 for each dishonoured NACH presentation.\nRepayment by NACH mandate of ₹16,251 per month.\nPrepayment: the Borrower may prepay in full at any time. No foreclosure or part-prepayment charges apply to this floating-rate loan."
+  }
+ ],
+ "expected": {
+  "received": 494100,
+  "total_repay": 585036,
+  "apr_pct": 11.3,
+  "flags": [
+   "G_kfs",
+   "G_lender",
+   "G_cool"
+  ],
+  "verdict": "green"
+ }
+}

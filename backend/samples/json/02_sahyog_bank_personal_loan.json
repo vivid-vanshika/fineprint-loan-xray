@@ -1,0 +1,26 @@
+{
+ "title": "Sahyog Bank personal loan with KFS",
+ "kind": "loan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Sahyog Bank Ltd\nPersonal Loan Agreement\nFictional sample document created for the FinePrint demo. Not a real offer.\nLender: Sahyog Bank Ltd\nBorrower: Neha Shah\nCustomer ID: SB-PL-204411\nKey Facts Statement (KFS)\nLoan amount: ₹1,00,000\nRate of interest: 18% per annum (reducing balance, fixed)\nLoan tenure: 12 months\nNumber of instalments: 12\nEMI amount: ₹9,168\nProcessing fee (3% of loan amount + 18% GST): ₹3,540\nNet disbursed amount: ₹96,460\nTotal amount payable: ₹1,10,016\nAnnual Percentage Rate (APR): 25.0%\nDate of first EMI: 05 February 2027\nCooling-off / look-up period: 3 days from disbursal, during which you may exit by repaying the principal and proportionate APR without any penalty."
+  },
+  {
+   "page": 2,
+   "text": "Other terms\nDefault: If the Borrower fails to pay any EMI on its due date, the Borrower shall be in default of that EMI.\nLate payment fee: ₹500 for each EMI not paid by its due date.\nPenal charges: 2% per month on the overdue instalment amount only.\nBounce charge: ₹590 (including GST) for each dishonoured NACH presentation.\nRepayment: NACH mandate for the EMI amount of ₹9,168 per month.\nForeclosure: allowed after 6 EMIs; foreclosure charge 2% of principal outstanding.\nRecovery agents will follow the Bank's fair practices code and will not contact anyone other than the Borrower.\nGrievance redressal: write to the Nodal Officer at the branch, or approach the RBI Ombudsman if not resolved in 30 days."
+  }
+ ],
+ "expected": {
+  "received": 96460,
+  "total_repay": 110016,
+  "apr_pct": 25.0,
+  "flags": [
+   "L0",
+   "G_kfs",
+   "G_lender",
+   "G_cool"
+  ],
+  "verdict": "green"
+ }
+}
